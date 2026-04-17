@@ -12,18 +12,7 @@
 	<link rel="stylesheet" href="style.css" type="text/css" media="screen"/>
 	<link rel="stylesheet" href="github-forkme-ribbon.css" type="text/css" media="screen"/>
 
-	<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>
-	<script src="./jquery.transit.js"></script>
-	<script src="./jquery.backstretch.js"></script>
-	<script src="./jquery.panelize.js"></script>
-	<!--<script src="jquery.panelize.js"></script>-->
-	<script type="text/javascript">
-
-	$(document).ready(function() {
-		$('#panelViewer').panelize();
-		$('body').backstretch('panelize-background.gif');
-	});
-	</script>
+	<script type="module" src="panelize.js"></script>
 
 </head>
 
@@ -62,7 +51,7 @@
 
 <div id="logo"><img src="panelize-logo.png" alt="panelize-logo" width="355" height="114"></div>
 
-<div id="panelViewer">
+<div id="panelViewer" data-panelize>
 	<img src="panelize-explained.jpg" usemap="#panelMap" border="0" width="2249" height="1350" alt="Panelize, the Comic"/>
 
 	<map name="panelMap">
